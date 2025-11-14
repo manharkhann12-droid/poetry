@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!doctype html>
+
+    <html lang="en">
+
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>lost moon Poetry — Poems by manhar khan 3</title>
+        <meta name="description"
+            content="lost moon poetry — bilingual poems (Urdu & English). Long-scroll reading, collections: Love, Nature, Sadness, Travel." />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;600&display=swap"
+            rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+        <style>
+            :root {
+                --bg: #fff7fb;
+                --card: #ffffff;
+                --muted: #6b6b6b;
+                --accent: #c45578;
+                /* soft rose */
+                --accent-2: #7b6ab8;
+                /* lavender */
+                --paper: #fffaf6;
+                --maxw: 1100px;
+            }
+
+            * {
+                box-sizing: border-box
+            }
+
+            html,
+            body {
+                height: 100%
+            }
+
+            body {
+                font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+                margin: 0;
+                /* background: linear-gradient(180deg, var(--paper), var(--bg)); */
+                color: #111;
+                line-height: 1.65;
+                background-color: #c45578;
+                -webkit-font-smoothing: antialiased
+            }
+
+            a {
+                color: inherit;
+                text-decoration: none
+            }
+
+            /* Header */
+            header {
+                position: sticky;
+                top: 0;
+                z-index: 70;
+                background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.8));
+                backdrop-filter: blur(6px);
+                border-bottom: 1px solid rgba(0, 0, 0, 0.04)
+            }
+
+            .nav {
+                max-width: var(--maxw);
+                margin: 0 auto;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 12px 18px
+            }
+
+            .brand {
+                display: flex;
+                gap: 12px;
+                align-items: center
+            }
+
+            .logo {
+                width: 54px;
+                height: 54px;
+                display: grid;
+                place-items: center;
+                border-radius: 12px;
+                background: linear-gradient(135deg, var(--accent), var(--accent-2));
+                box-shadow: 0 8px 26px rgba(120, 60, 90, 0.12);
+                color: white;
+                font-weight: 700;
+                font-family: 'Playfair Display'
+            }
+
+            .brand h1 {
+                font-family: 'Playfair Display';
+                margin: 0;
+                font-size: 18px
+            }
+
+            .brand small {
+                display: block;
+                color: var(--muted);
+                font-size: 12px
+            }
+
+            .nav ul {
+                display: flex;
+                gap: 12px;
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                align-items: center
+            }
+
+            .nav a.button {
+                padding: 8px 14px;
+                border-radius: 999px;
+                background: var(--accent);
+                color: white;
+                font-weight: 600;
+                box-shadow: 0 8px 26px rgba(196, 85, 108, 0.12)
+            }
+
+            .nav a.navlink {
+                padding: 8px 10px;
+                border-radius: 8px;
+                color: var(--muted);
+                font-weight: 600
+            }
+
+            .nav a.navlink:hover {
+                color: var(--accent)
+            }
+
+            .container {
+                max-width: var(--maxw);
+                margin: 34px auto;
+                padding: 0 18px;
+                color: #0e0d0d;
+            }
+
+            /* Hero */
+            .hero {
+                display: grid;
+                grid-template-columns: 1fr 340px;
+                gap: 28px;
+                align-items: start;
+                color: #7e2908;
+            }
+
+            .hero-card {
+                background: var(--card);
+                border-radius: 16px;
+                padding: 34px;
+                box-shadow: 0 18px 50px rgba(30, 30, 30, 0.06);
+                position: relative;
+                overflow: hidden
+            }
+
+            .hero-card .decor {
+                position: absolute;
+                right: -80px;
+                top: -60px;
+                width: 320px;
+                height: 320px;
+                background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.6), transparent 40%);
+                transform: rotate(20deg);
+                opacity: 0.95
+            }
+
+            .hero h2 {
+                font-family: 'Playfair Display';
+                font-size: 36px;
+                margin: 0 0 10px;
+                color: #b11818;
+
+            }
+
+            .hero p.lead {
+                color: #370101;
+                margin: 0 0 18px
+            }
+
+            p {
+                color: #2c2b2b;
+
+
+            }
+
+            .lead {
+                display: block;
+                margin-block-start: 1em;
+                margin-block-end: 1em;
+                margin-inline-start: 0px;
+                margin-inline-end: 0px;
+                unicode-bidi: isolate;
+                color: #6b6b6b;
+            }
+
+            .hero .meta {
+                display: flex;
+                gap: 12px;
+                align-items: center;
+                color: var(--muted);
+                font-size: 14px
+            }
+
+            /* Category nav */
+            .category-nav {
+                display: flex;
+                gap: 8px;
+                margin-top: 16px;
+                flex-wrap: wrap
+            }
+
+            .cat {
+                padding: 8px 12px;
+                border-radius: 999px;
+                border: 1px solid rgba(0, 0, 0, 0.06);
+                background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.01));
+                font-weight: 700;
+                cursor: pointer;
+                font-size: 14px
+            }
+
+            .cat:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 10px 30px rgba(120, 60, 90, 0.06)
+            }
+
+            /* Poems list */
+            .poems {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 16px;
+                margin-top: 22px
+            }
+
+            .poem-card {
+                background: var(--card);
+                padding: 18px;
+                border-radius: 12px;
+                box-shadow: 0 8px 28px rgba(30, 30, 30, 0.04);
+                transition: transform .28s ease, box-shadow .28s ease
+            }
+
+            .poem-card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 24px 60px rgba(30, 30, 30, 0.06)
+            }
+
+            .poem-card h3 {
+                font-family: 'Playfair Display';
+                margin: 0 0 6px;
+                font-size: 20px
+            }
+
+            .poem-card p.snippet {
+                color: var(--muted);
+                margin: 0 0 8px
+            }
+
+            .tags {
+                display: flex;
+                gap: 8px;
+                flex-wrap: wrap
+            }
+
+            .tag {
+                font-size: 12px;
+                padding: 6px 8px;
+                border-radius: 8px;
+                border: 1px solid rgba(0, 0, 0, 0.06)
+            }
+
+            /* Full poem area (long content) */
+            .full-poems {
+                margin-top: 36px
+            }
+
+            .full-poem {
+                background: linear-gradient(180deg, #fff, #fff8fb);
+                padding: 28px;
+                border-radius: 14px;
+                margin-bottom: 18px;
+                transition: transform .25s
+            }
+
+            .full-poem:hover {
+                transform: translateY(-4px)
+            }
+
+            .full-poem h2 {
+                font-family: 'Playfair Display';
+                margin: 0 0 12px
+            }
+
+            .stanza {
+                margin: 14px 0;
+                padding-left: 14px;
+                border-left: 3px dashed rgba(0, 0, 0, 0.04)
+            }
+
+            .urdu {
+                font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+                direction: rtl;
+                text-align: right;
+                font-size: 18px
+            }
+
+            /* Page-like sections (simulated multiple pages) */
+            .section {
+                padding-top: 8px
+            }
+
+            /* Gallery quotes */
+            .gallery {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 12px;
+                margin-top: 20px
+            }
+
+            .quote {
+                padding: 18px;
+                border-radius: 12px;
+                background: linear-gradient(180deg, #fff, #fffefc);
+                font-style: italic;
+                box-shadow: 0 8px 26px rgba(30, 30, 30, 0.04)
+            }
+
+            /* About */
+            .about-grid {
+                display: grid;
+                grid-template-columns: 1fr 320px;
+                gap: 18px
+            }
+
+            .bio {
+                background: var(--card);
+                padding: 18px;
+                border-radius: 12px
+            }
+
+            /* Contact */
+            form {
+                display: flex;
+                flex-direction: column;
+                gap: 10px
+            }
+
+            input,
+            textarea {
+                padding: 12px;
+                border-radius: 10px;
+                border: 1px solid rgba(0, 0, 0, 0.06);
+                font-size: 14px
+            }
+
+            button.send {
+                padding: 12px;
+                border-radius: 10px;
+                border: none;
+                background: var(--accent);
+                color: white;
+                font-weight: 700
+            }
+
+            footer {
+                padding: 36px 0;
+                margin-top: 36px;
+                border-top: 1px solid rgba(0, 0, 0, 0.04);
+                background: transparent
+            }
+
+            /* Responsive */
+            @media (max-width:980px) {
+                .hero {
+                    grid-template-columns: 1fr
+                }
+
+                .about-grid {
+                    grid-template-columns: 1fr
+                }
+
+                .poems {
+                    grid-template-columns: 1fr
+                }
+
+                .gallery {
+                    grid-template-columns: repeat(2, 1fr)
+                }
+            }
+
+            @media (max-width:600px) {
+                .nav ul {
+                    display: none
+                }
+
+                .hero h2 {
+                    font-size: 26px
+                }
+
+                .gallery {
+                    grid-template-columns: 1fr
+                }
+
+                .logo {
+                    width: 44px;
+                    height: 44px
+                }
+            }
+
+            /* small helpers */
+            .muted {
+                color: var(--muted)
+            }
+
+            /* subtle fade-in on scroll */
+            .fade {
+                opacity: 0;
+                transform: translateY(8px);
+                transition: opacity .6s ease, transform .6s ease
+            }
+
+            .fade.show {
+                opacity: 1;
+                transform: none
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <nav class="nav">
+                <div class="brand">
+                    <div class="logo"><img src="weblogoimg.jpg" alt=""
+                            style="width: 51px;height: 50px; border-radius: 10px;"></div>
+                    <div>
+                        <h1>lost moon poetry</h1>
+                        <small>Words in Urdu & English • Long scroll</small>
+                    </div>
+                </div>
+                <ul>
+                    <li><a class="navlink" href="#home" data-target="home">Home</a></li>
+                    <li><a class="navlink" href="#love" data-target="love">Love</a></li>
+                    <li><a class="navlink" href="#nature" data-target="nature">divine Beauty</a></li>
+                    <li><a class="navlink" href="#sad" data-target="sad">Sadness</a></li>
+                    <li><a class="navlink" href="#about" data-target="about">About</a></li>
+                    <li><a class="button" href="#contact" data-target="contact">Contact</a></li>
+                </ul>
+            </nav>
+
+        </header>
+        <main class="container">
+            <!-- HOME -->
+            <section id="home" class="section fade show">
+                <div class="hero" style=" background-color: #744755;">
+                    <div class="hero-card">
+                        <div class="decor"></div>
+                        <h2>Welcome to lost moon Poetry Garden</h2>
+                        <p class="lead">A long-scroll collection of poems in both Urdu and English — gentle, reflective,
+                            and
+                            crafted for slow reading. Explore collections, read long-form pieces, or simply sit and let
+                            the
+                            words stay.</p>
+                        <div class="meta muted">Updated: <strong>November 7, 2025</strong> • Collections: Love, Nature,
+                            Sadness</div>
+                        <div class="category-nav">
+                            <div class="cat" data-scroll="#love">Love Poems</div>
+                            <div class="cat" data-scroll="#nature">Nature Poems</div>
+                            <div class="cat" data-scroll="#sad">Sad Poems</div>
+                            <div class="cat" data-scroll="#full">All Poems</div>
+                        </div>
+
+                        <div class="poems" style="margin-top:20px" aria-live="polite">
+                            <article class="poem-card">
+                                <h3><a class="poem-link" href="#poem-quiet-house">The Quiet House</a></h3>
+                                <p class="snippet">I walked through rooms of hushed light, each corner kept a whisper of
+                                    you...</p>
+                                <div class="tags"><span class="tag">Free Verse</span><span class="tag">Home</span></div>
+                                <img src="webimg13.jpg"
+                                    style="width: 250px;height: 250px;padding: auto;border-radius:8px;">>
+                            </article>
+
+                            <article class="poem-card">
+                                <h3><a class="poem-link" href="#poem-rain">Echoes of Rain</a></h3>
+                                <p class="snippet">🌧 "Rain falls like tears from the sky"
+                                    "Washing away memories, that never die"
+                                    "A soothing sound, that heals the heart"
+                                    "In the monsoon, love and pain revive"
+                                    silence...</p>
+                                <div class="tags"><span class="tag">Romantic</span><span class="tag">Meditative</span>
+                                    <img src="webimg9.jpg"
+                                        style="width: 250px;height: 250px;padding: auto;border-radius:8px;">>
+
+                                </div>
+                            </article>
+
+                            <article class="poem-card">
+                                <h3><a class="poem-link" href="#poem-urdu-1"></a>lonliness</h3>
+                                <p class="snippet">"In loneliness, your face,
+                                    How can I forget,
+                                    Painful arrows come, In the rain of memories"</p>
+                                <div class="tags"><span class="tag">Urdu</span><span class="tag">Nature</span>
+                                    <img src="webimg10.jpg" alt=""
+                                        style=" width: 250px;height: 250px;padding: auto;border-radius:8px;">
+
+                                </div>
+                            </article>
+
+                            <article class="poem-card">
+                                <h3><a class="poem-link" href="#poem-night-train">Night Train</a></h3>
+                                <p class="snippet">Stations bleed like small memories under sodium lights...</p>
+                                <div class="tags"><span class="tag">Travel</span><span class="tag">Short</span>
+                                    <img src="webimg14.jpg" alt=""
+                                        style="width: 250px;height: 250px;padding: auto;border-radius:8px;">
+
+                                </div>
+                            </article>
+
+                        </div>
+                    </div>
+
+                    <aside>
+                        <div
+                            style="padding:20px;border-radius:12px;background:linear-gradient(180deg,#fff,#fffefc);box-shadow:0 8px 26px rgba(30,30,30,0.04)">
+                            <h4 style="margin-top:0;font-family:'Playfair Display'">Featured lines</h4>
+                            <div style="display:flex;flex-direction:column;gap:12px;margin-top:10px">
+                                <div style="font-style:italic">you were a sentence i learned by heart — and then
+                                    misplaced.
+                                </div>
+                                <div style="font-style:italic">‏تیری مرضی ہے، تُو رہے، نہ رہے
+                                    تجھ پہ _اب اختیار تھوڑی ہے
+
+                                    دِل میں تم ہو، تمہاری یادیں ہیں
+                                    کوئی____ اُجڑا دیار تھوڑی ہے!
+
+                                    تیری یادوں سے زندگی ہے مری
+                                    تب ہی کہتا ہوں یار! "تھوڑی ہے"
+
+                                    دائمی عشق_ مجھ کو لاحق ہے چار دِن کا ____بخار تھوڑی ہے!
+                                </div>
+                                <div style="font-style:italic">sometimes a goodbye arrives like rain—unexpected and
+                                    kind.
+                                    <img src="webimg7.jpg" alt=""
+                                        style="width: 280px;height: 250px;padding: auto;border-radius:8px;">
+                                </div>
+                            </div>
+
+                            <div style="margin-top:14px">
+                                <h4 style="margin:0 0 8px">Subscribe</h4>
+                                <input placeholder="Email address"
+                                    style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.06)" />
+                                <button
+                                    style="margin-top:8px;padding:10px 12px;border-radius:8px;border:none;background:var(--accent-2);color:white;font-weight:700">Subscribe</button>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- LOVE -->
+            <section id="love" class="section fade">
+                <h2 style="font-family:'Playfair Display'">Love Poems</h2>
+                <div class="full-poems" id="full">
+                    <article class="full-poem" id="poem-rain">
+                        <h2>Echoes of Rain</h2>
+                        <div class="stanza">
+                            Rain writes your name on the window and leaves me the punctuation of silence.<br>
+                            Each drop a soft footfall, and I catalogue the ways you didn't come.
+                        </div>
+                        <div class="stanza">
+                            Lamps hum like tired stars; the city folds its paper wings.<br>
+                            I press my palm to the glass until the cold draws an outline of a memory.
+                            <img src="webimg6.jpg" alt="" style=" width: 250px;height: 250px;padding:
+                                auto;border-radius:8px;">
+                        </div>
+                    </article>
+
+                    <article class="full-poem">
+                        <h2>Letters to Darkness</h2>
+                        <div class="stanza"> there is a moment before the dawn,
+                            Where hope feels tired and almost gone—
+                            Yet even then the dark confesses slow,
+                            “Every end waits for a new light to grow.”</div>
+                        <div class="stanza"> <img src="web15.jpg" alt=""
+                                style=" width: 250px;height: 250px;padding: auto;border-radius:8px;"> </div>
+
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- NATURE -->
+            <section id="nature" class="section fade">
+                <h2 style="font-family:'Playfair Display'">
+                    <h2 style="font-family:'Playfair Display'">Divine beauty</h2>
+                    <div class="full-poems">
+                        <article class="full-poem" id="poem-urdu-1">
+                            <h2 style="font-family:'Playfair Display'">تہجّد</h2>
+                            <p class="urdu"><br>>تہجّد<br>
+                                تہجّد کا ایک سجدہ بند راستے کھول دیتا ہے پھر جو
+                                <br> ۔ناممکن ہو وہ ممکن ہو جاتا ہے<br>
+
+                            </p> <img src="img 17.jpg" alt=""
+                                style="width: 250px;height: 250px;padding: auto;border-radius:8px;">
+                        </article>
+
+                        <article class="full-poem">
+                            <h2>The Garden of Hours</h2>
+                            <div class="stanza">Hours grow like flowers if you water them with attention.</div>
+                            <div class="stanza"> "In the garden of hours, time blooms sweet"
+                                "Every momentis a flower, that can't be beat"<img src="webimg5.jpg" alt=""
+                                    style="width: 250px;height: 250px;padding: auto;border-radius:8px;"></div>
+                        </article>
+                    </div>
+            </section>
+
+            <!-- SAD -->
+            <section id="sad" class="section fade">
+                <h2 style="font-family:'Playfair Display'">Sadness & Solitude</h2>
+                <div class="full-poems">
+                    <article class="full-poem" id="poem-quiet-house">
+                        <h2>The Quiet House</h2>
+                        <div class="stanza">
+                            🌫 "Silence is the voice of the soul"
+                            "Whispering secrets, without a sound"
+                            "In quiet moments, we find our peace"
+                            <img src="webimg4.jpg" alt=""
+                                style="width: 250px;height: 250px;padding: auto;border-radius:8px;">
+                        </div>
+                        <div class="stanza">
+                            "Stillness is the language of the heart"
+                            "A symphony of thoughts, that never depart"
+                            "In the silence, we hear our true voice"
+
+                        </div>
+                    </article>
+                    <article class="full-poem">
+                        <h2>Inventory of Small Things</h2>
+                        <div class="stanza"> "You are strong, and capable"
+                            "You are brave, and beautiful too"
+                            "Never forget, your worth and value"</div>
+                        <div class="stanza"> "Hope is the light, that shines in the dark"
+                            "It guides us through, the toughest times"
+                            "And leads us, to a brighter tomorrow"<img src="webimg2.jpg" alt=""
+                                style="width: 250px;height: 250px;padding: auto;border-radius:8px;"></div>
+
+
+                    </article>
+                </div>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about" class="section fade">
+                <h2 style="font-family:'Playfair Display'">About the Poet</h2>
+                <div class="about-grid">
+                    <div class="bio">
+                        <p class="muted">manhar writes in Urdu and English. Her poems are short meditations and
+                            long-form
+                            reflections — often inspired by small domestic moments, nature, and journeys. This
+                            long-scroll
+                            site is made so readers can stay in the same mood and read many pieces without interruption.
+                        </p>
+
+                        <p style="margin-top:12px">If you'd like your poem featured or want to collaborate, please use
+                            the
+                            contact form below. You can also request new collections, translations, or prints.</p>
+
+                        <div style="display:flex;gap:10px;margin-top:12px">
+                            <div style="padding:8px 12px;border-radius:10px;background:var(--card);">Languages: Urdu &
+                                English</div>
+                            <div style="padding:8px 12px;border-radius:10px;background:var(--card);">Collections: Love,
+                                Nature, Sad</div><img src="webimg3.jpg" alt=""
+                                style="width: 250px;height: 250px;padding: auto;border-radius:8px;">
+                        </div>
+                    </div>
+
+                    <aside style="background:var(--card);padding:18px;border-radius:12px;align-self:start">
+                        <h4 style="margin:0 0 8px">Quick facts</h4>
+                        <p class="muted" style="margin:0 0 6px">Location: Pakistan</p>
+                        <p class="muted" style="margin:0 0 6px">Writes: Short & long poems, bilingual</p>
+                        <p class="muted" style="margin:0">Available for readings & workshops</p>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact" class="section fade">
+                <h2 style="font-family:'Playfair Display'">Contact & Submit</h2>
+                <div style="display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:12px">
+                    <form onsubmit="event.preventDefault();alert('Thank you — form demo only.');"
+                        style="background:var(--card);padding:18px;border-radius:12px">
+                        <label class="muted">Your name</label>
+                        <input placeholder="Name" required />
+                        <label class="muted">Email</label>
+                        <input placeholder="you@email.com" type="email" required />
+                        <label class="muted">Message or Poem (short)</label>
+                        <textarea placeholder="Write or paste a short poem" rows="6" required></textarea>
+                        <button class="send" type="submit">Send message</button>
+                    </form>
+
+                    <aside style="background:var(--card);padding:18px;border-radius:12px">
+                        <h4 style="margin:0 0 8px">Subscribe for new poems</h4>
+                        <p class="muted">Monthly updates — short list of new poems and event invites.</p>
+                        <input placeholder="Email address"
+                            style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.06)" />
+                        <button
+                            style="margin-top:10px;padding:10px;border-radius:8px;border:none;background:var(--accent);color:white;font-weight:700">Subscribe</button>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- GALLERY / QUOTES -->
+            <section class="section fade">
+                <h2 style="font-family:'Playfair Display'">Gallery & Lines</h2>
+                <div class="gallery">
+                    <div class="quote"> "Dreams are the stars, that twinkle in our eyes"
+                        "They guide us, through the darkest skies"
+                        "And lead us, to a brighter sunrise"
+                    </div>
+                    <div class="quote">پھسلا تو میاں! طے ہے کہ غرقاب تو ہو گا
+                        آنکھوں میں سمندر نہ سہی ، خواب تو ہو گا
+
+                        گم صم سا جو اک شخص ہے دالان میں بیٹھا
+                        اس کا بھی۔۔۔۔ کوئی حلقہِ احباب تو ہو گا!
+
+                        مت مجھ سے الجھ یار، بس اتنا سا سمجھ لے
+                        جو خود کو میسر نہیں۔۔۔۔ نایاب تو ہوگا</div>
+                    <div class="quote"> "The moon glows brightest in the darkest night" 💫
+                        "Shine your light, no matter how small"</div>
+                    <div class="quote">
+                        "Love is the light that shines in the darkest night ,
+                        Let it guide you, and fill your heart with joy ,
+                        Spread love, kindness, and warmth wherever you go ."
+                    </div>
+                    <div class="quote">پلکوں کی منڈیروں پے اُتر آتے ہیں چُپ چَاپ
+                        !!!..غَم ایسے پرندے ہیں جو پَالے نہیں جاتے
+
+                        جب تھا تو بہت پُختہ تھا اِک شَخص سے رِشتہ
+                        ٹُوٹَا ہے تو اب ٹکڑے سَنبھالے نہیں جاتے
+
+                        کُچھ لوگوں کی ہر دُور میں پڑتی ہے ضرُورت
+                        کُچھ لوگ کبھی دِل سے نکالے نہیں جاتے...!!!!</div>
+                    <div class="quote">
+                        "Moonlight is the whisper of the night"
+                        "It speaks to our souls, and calms our hearts"
+                        "And fills our dreams, with sweet delight"
+                    </div>
+            </section>
+
+        </main>
+        <footer
+            style="text-align: center;padding:30px;border-top: 1px solid rgb(223, 26, 92); background-color:rgb(116, 31, 59);">
+            <div class="container"
+                style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background-color: rgb(116, 31, 59);">
+                <div style="color:black">© moon lost Poetry Garden • 2024–2025</div>
+                <div style="color:black">written by ♥ Manhar —khan </div>
+            </div>
+        </footer>
+        <script>
+            // Smooth internal navigation + reveal on scroll
+            document.querySelectorAll('[data-scroll]').forEach(el => el.addEventListener('click', () => {
+                const target = document.querySelector(el.getAttribute('data-scroll'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }));
+
+            // Nav links
+            document.querySelectorAll('.navlink').forEach(a => a.addEventListener('click', e => {
+                e.preventDefault(); const id = a.getAttribute('href'); const el = document.querySelector(id);
+                if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }));
+
+            // Fade-in on scroll
+            const fades = document.querySelectorAll('.fade');
+            const io = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('show');
+                });
+            }, { threshold: 0.08 });
+            fades.forEach(f => io.observe(f));
+        </script>
+    </body>
+
+    </html>
+</body>
+
+</html>
